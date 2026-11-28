@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | Saeed Book Bank</title>
+  <meta name="description" content="Contact Saeed Book Bank.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body id="page-contact">
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- Header and navigation: identical on every page -->
+  <header id="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">Saeed Book Bank</a>
+      <nav aria-label="Main navigation">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="books.html">Books</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html" aria-current="page">Contact</a></li>
+          <li><a href="suggestions.html">Suggestions</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <div class="container">
+      <h1>Contact us</h1>
+      <p class="lead">Send us a question about a book or an order.</p>
+      <div class="two-col">
+        <!-- Form validation with JavaScript is added in Phase 3 -->
+        <form id="contact-form" action="#" method="post">
+          <div class="form-row">
+            <label for="c-name">Name</label>
+            <input type="text" id="c-name" name="name" required>
+          </div>
+          <div class="form-row">
+            <label for="c-email">Email</label>
+            <input type="email" id="c-email" name="email" required>
+          </div>
+          <div class="form-row">
+            <label for="c-phone">Phone (optional)</label>
+            <input type="tel" id="c-phone" name="phone">
+          </div>
+          <div class="form-row">
+            <label for="c-subject">Subject</label>
+            <input type="text" id="c-subject" name="subject" required>
+          </div>
+          <div class="form-row">
+            <label for="c-message">Message</label>
+            <textarea id="c-message" name="message" rows="6" required></textarea>
+          </div>
+          <button class="btn" type="submit">Send message</button>
+        </form>
+
+        <aside class="info-box" aria-labelledby="details-title">
+          <h2 id="details-title">Store details</h2>
+          <ul>
+            <li>Email: <a href="mailto:saeedbookbank@yahoo.com">saeedbookbank@yahoo.com</a></li>
+            <li><a href="http://www.facebook.com/saeedbookbankf7">Facebook page</a></li>
+            <li><a href="http://sublists.saeedbookbank.net">Download book catalogues</a></li>
+            <li><a href="http://saeedbookbank.com/">Original website</a></li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+
+  </main>
+
+  <!-- Footer: identical on every page -->
+  <footer id="site-footer">
+    <div class="container footer-inner">
+      <p>Book information and cover images belong to
+        <a href="http://saeedbookbank.com/">Saeed Book Bank</a>.
+        Website redesign by ForgeCode, a student project for CSC-114, Bahria University Islamabad.</p>
+      <ul class="footer-links">
+        <li><a href="http://www.facebook.com/saeedbookbankf7">Facebook page</a></li>
+        <li><a href="http://sublists.saeedbookbank.net">Download book catalogues</a></li>
+        <li><a href="http://saeedbookbank.com/">Original website</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>
