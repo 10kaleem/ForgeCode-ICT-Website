@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Suggestions | Saeed Book Bank</title>
+  <meta name="description" content="Suggest a book, a subject or a change to the website.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body id="page-suggestions">
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- Header and navigation: identical on every page -->
+  <header id="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">Saeed Book Bank</a>
+      <nav aria-label="Main navigation">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="books.html">Books</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="suggestions.html" aria-current="page">Suggestions</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <div class="container narrow">
+      <h1>Suggestions</h1>
+      <p class="lead">Tell us which book or subject you would like to see, or how we can improve the website.</p>
+      <!-- Form validation with JavaScript is added in Phase 3 -->
+      <form id="suggestion-form" action="#" method="post">
+        <div class="form-row">
+          <label for="s-name">Name</label>
+          <input type="text" id="s-name" name="name" required>
+        </div>
+        <div class="form-row">
+          <label for="s-email">Email</label>
+          <input type="email" id="s-email" name="email" required>
+        </div>
+        <div class="form-row">
+          <label for="s-type">Suggestion type</label>
+          <select id="s-type" name="type">
+            <option value="book">A book</option>
+            <option value="subject">A subject</option>
+            <option value="website">The website</option>
+          </select>
+        </div>
+        <div class="form-row">
+          <label for="s-message">Your suggestion</label>
+          <textarea id="s-message" name="message" rows="6" required></textarea>
+        </div>
+        <button class="btn" type="submit">Send suggestion</button>
+      </form>
+    </div>
+
+  </main>
+
+  <!-- Footer: identical on every page -->
+  <footer id="site-footer">
+    <div class="container footer-inner">
+      <p>Book information and cover images belong to
+        <a href="http://saeedbookbank.com/">Saeed Book Bank</a>.
+        Website redesign by ForgeCode, a student project for CSC-114, Bahria University Islamabad.</p>
+      <ul class="footer-links">
+        <li><a href="http://www.facebook.com/saeedbookbankf7">Facebook page</a></li>
+        <li><a href="http://sublists.saeedbookbank.net">Download book catalogues</a></li>
+        <li><a href="http://saeedbookbank.com/">Original website</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>
