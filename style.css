@@ -137,3 +137,14 @@ main { padding-bottom: 48px; }
   margin: 0 0 8px;
   padding: 0;
 }
+.chips a {
+  display: block;
+  padding: 8px 16px;
+  background: #fff;
+  border: 1px solid var(--grey);
+  border-radius: 4px;
+  text-decoration: none;
+}
+.chips a:hover { border-color: var(--amber); }
+
+.steps { padding-left: 20px; max-width: 640px; }
