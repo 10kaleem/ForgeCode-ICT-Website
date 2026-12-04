@@ -124,3 +124,16 @@ main { padding-bottom: 48px; }
 .btn:hover { background: var(--blue); color: #fff; }
 .btn-whatsapp { background: var(--green); color: #fff; }
 .btn-whatsapp:hover { background: var(--blue); color: #fff; }
+#hero {
+  background: var(--grey);
+  padding: 56px 0;
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  list-style: none;
+  margin: 0 0 8px;
+  padding: 0;
+}
