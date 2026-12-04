@@ -57,3 +57,20 @@ select:focus-visible, textarea:focus-visible, summary:focus-visible {
 main { padding-bottom: 48px; }
 .section { margin-top: 40px; }
 .lead { font-size: 1.1rem; margin: 0 0 20px; max-width: 640px; }
+#site-header { background: var(--blue); }
+.header-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px 24px;
+  padding-top: 12px;
+  padding-bottom: 12px;
+}
+.logo {
+  font-family: var(--font-heading);
+  font-size: 1.4rem;
+  font-weight: bold;
+  color: #fff;
+  text-decoration: none;
+}
