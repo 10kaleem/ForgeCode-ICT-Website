@@ -1,0 +1,21 @@
+:root {
+  --blue: #1B3A5C;        /* header, footer, headings */
+  --amber: #C8892B;       /* buttons and highlights */
+  --cream: #FAF7F2;       /* page background */
+  --text: #222222;        /* body text */
+  --grey: #E6E1D8;        /* borders and table header */
+  --green: #1E7A46;       /* WhatsApp button only */
+  --font-heading: Georgia, "Times New Roman", serif;
+  --font-body: Arial, Helvetica, sans-serif;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.6;
+  color: var(--text);
+  background: var(--cream);
+}
