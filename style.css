@@ -183,3 +183,21 @@ main { padding-bottom: 48px; }
 .meta dd { margin: 0 0 4px 90px; }
 .detail-price { font-size: 1.8rem; font-weight: bold; color: var(--blue); margin: 16px 0 0; }
 .note { margin: 0 0 20px; font-size: 0.9rem; }
+.two-col {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 40px;
+  align-items: start;
+}
+.form-row { margin-bottom: 16px; }
+label { display: block; margin-bottom: 4px; font-weight: bold; }
+input, select, textarea {
+  width: 100%;
+  max-width: 520px;
+  padding: 10px;
+  font-family: var(--font-body);
+  font-size: 1rem;
+  border: 1px solid #777;
+  border-radius: 4px;
+  background: #fff;
+}
