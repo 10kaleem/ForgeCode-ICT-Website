@@ -121,3 +121,6 @@ main { padding-bottom: 48px; }
   border-radius: 4px;
   cursor: pointer;
 }
+.btn:hover { background: var(--blue); color: #fff; }
+.btn-whatsapp { background: var(--green); color: #fff; }
+.btn-whatsapp:hover { background: var(--blue); color: #fff; }
