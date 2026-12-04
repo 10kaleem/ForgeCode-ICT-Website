@@ -201,3 +201,15 @@ input, select, textarea {
   border-radius: 4px;
   background: #fff;
 }
+.info-box { background: #fff; border: 1px solid var(--grey); padding: 20px; }
+.info-box ul { margin: 0; padding-left: 20px; }
+
+.table-wrap { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; background: #fff; }
+caption { text-align: left; padding-bottom: 8px; font-size: 0.9rem; }
+th, td { padding: 10px 12px; text-align: left; border: 1px solid var(--grey); }
+th { background: var(--grey); }
+
+.faq-item { border-bottom: 1px solid var(--grey); padding: 4px 0; }
+.faq-item summary { cursor: pointer; font-weight: bold; padding: 12px 0; }
+.faq-item p { margin: 0 0 12px; }
