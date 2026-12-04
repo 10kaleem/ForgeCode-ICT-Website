@@ -51,3 +51,9 @@ select:focus-visible, textarea:focus-visible, summary:focus-visible {
   padding: 8px 12px;
   z-index: 10;
 }
+
+.container { max-width: 100px; margin: 10 auto; padding: 0 20px; }
+.narrow { max-width: 760px; }
+main { padding-bottom: 48px; }
+.section { margin-top: 20px; }
+.lead { font-size: 1.1rem; margin: 0 0 20px; max-width: 640px; }
