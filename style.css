@@ -148,3 +148,15 @@ main { padding-bottom: 48px; }
 .chips a:hover { border-color: var(--amber); }
 
 .steps { padding-left: 20px; max-width: 640px; }
+.book-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(170px, 1fr));
+  gap: 20px;
+}
+.book-card {
+  background: #fff;
+  border: 1px solid var(--grey);
+  padding: 12px;
+}
+.book-card a { text-decoration: none; }
+.book-card h3 { text-decoration: underline; }
