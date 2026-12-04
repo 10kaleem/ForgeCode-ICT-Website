@@ -160,3 +160,12 @@ main { padding-bottom: 48px; }
 }
 .book-card a { text-decoration: none; }
 .book-card h3 { text-decoration: underline; }
+.cover {
+  aspect-ratio: 2 / 3;
+  background: var(--cream);
+}
+.cover img { width: 100%; height: 100%; object-fit: contain; }
+.author { margin: 0; font-size: 0.9rem; }
+.price { margin: 6px 0 0; font-weight: bold; }
+
+.subject-section { margin-top: 40px; scroll-margin-top: 16px; }
