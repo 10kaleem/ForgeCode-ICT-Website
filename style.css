@@ -38,7 +38,24 @@ select:focus-visible, textarea:focus-visible, summary:focus-visible {
   outline: 3px solid var(--amber);
   outline-offset: 2px;
 }
-
+.logo:hover { color: #fff; }
+.nav-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.nav-list a {
+  display: block;
+  padding: 8px 12px;
+  color: #fff;
+  text-decoration: none;
+  border-bottom: 3px solid transparent;
+}
+.nav-list a:hover { border-bottom-color: var(--amber); color: #fff; }
+.nav-list a[aria-current="page"] { border-bottom-color: var(--amber); font-weight: bold; }
 
 .skip-link {
   position: absolute;
