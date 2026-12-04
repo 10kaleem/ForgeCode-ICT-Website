@@ -91,3 +91,20 @@ main { padding-bottom: 48px; }
   color: #fff;
   text-decoration: none;
 }
+
+#site-footer {
+  background: var(--blue);
+  color: #fff;
+  padding: 28px 0;
+  font-size: 0.9rem;
+}
+#site-footer a { color: #fff; }
+.footer-inner p { margin: 0 0 12px; max-width: 700px; }
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 24px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
