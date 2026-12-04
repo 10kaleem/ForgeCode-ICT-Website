@@ -32,3 +32,15 @@ h3 { font-size: 1rem; margin: 8px 0 4px; }    /* book title in a card */
 a { color: var(--blue); }
 a:hover { color: var(--amber); }
 img { max-width: 100%; display: block; }
+
+.skip-link {
+  position: absolute;
+  left: -999px;
+}
+.skip-link:focus {
+  left: 10px;
+  top: 10px;
+  background: #fff;
+  padding: 8px 12px;
+  z-index: 10;
+}
