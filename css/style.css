@@ -222,3 +222,4 @@ th { background: var(--grey); }
   .detail-cover { max-width: 220px; }
   .book-grid { grid-template-columns: repeat(2, 1fr); gap: 12px; }
 }
+
