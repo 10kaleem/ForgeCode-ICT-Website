@@ -39,6 +39,13 @@
         <li><a href="#biography">Biography</a></li>
       </ul>
 
+      <!-- Live search: filtered by js/script.js -->
+      <div class="form-row">
+        <label for="book-search">Search books</label>
+        <input type="search" id="book-search" placeholder="Type a title or author…" autocomplete="off">
+      </div>
+      <p id="search-status" aria-live="polite"></p>
+
     <section class="subject-section" id="history-politics" aria-labelledby="history-politics-title">
       <h2 id="history-politics-title">History &amp; Politics</h2>
       <div class="book-grid">
@@ -200,5 +207,6 @@
       </ul>
     </div>
   </footer>
+  <script src="js/script.js"></script>
 </body>
 </html>

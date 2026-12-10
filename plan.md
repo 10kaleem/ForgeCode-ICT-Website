@@ -1,7 +1,8 @@
 # Plan — JavaScript Feature: Live Book Search (Books page)
 
 **Team:** ForgeCode (CSC-114) · **Branch:** `arena/647914e5-forgecode-ict-website`
-**Status:** plan only — no code written yet, waiting for approval.
+**Status:** implemented and tested — `js/script.js` created, `books.html` updated with 3
+additions (8 added lines, 0 deleted), all 37 automated DOM test assertions pass (jsdom).
 
 ---
 
@@ -180,7 +181,13 @@ anything.
   compare against, e.g. read the `<h3>` instead of the whole card. (Shows you understand
   the code, not just memorised it.)
 
-## 8. Next step
+## 8. Result
 
-On approval: create `js/script.js`, make the 3 insertions in `books.html`, then run the
-test checklist in §6 and demo with step 2 (`money`).
+Implementation done:
+
+- ✅ `js/script.js` created (feature code exactly as specified in §5)
+- ✅ `books.html` — 3 additive insertions made (`git diff` shows 8 added / 0 deleted lines)
+- ✅ Test checklist §6 executed via an automated jsdom test — **all 37 assertions passed**:
+  structure intact, `money` / `AFGHAN` / `walter` / `zzzz` / clear / whitespace / price /
+  apostrophe searches, empty-section hiding, Best sellers table never hidden, no JS errors,
+  other pages untouched.
