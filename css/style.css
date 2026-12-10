@@ -223,3 +223,20 @@ th { background: var(--grey); }
   .book-grid { grid-template-columns: repeat(2, 1fr); gap: 12px; }
 }
 
+/* Back to top button (js/backtotop.js) */
+.back-to-top {
+  position: fixed;
+  right: 16px;
+  bottom: 16px;
+  z-index: 50;
+  display: none;
+  padding: 10px 16px;
+  border: 0;
+  border-radius: 4px;
+  background: var(--amber);
+  color: var(--text);
+  font: inherit;
+  font-weight: bold;
+  cursor: pointer;
+}
+.back-to-top.show { display: block; }
