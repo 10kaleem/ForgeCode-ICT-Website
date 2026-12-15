@@ -18,6 +18,9 @@ body {
   line-height: 1.6;
   color: var(--text);
   background: var(--cream);
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
 }
 
 h1, h2, h3 {
@@ -240,3 +243,8 @@ th { background: var(--grey); }
   cursor: pointer;
 }
 .back-to-top.show { display: block; }
+
+
+#site-footer {
+  margin-top: auto;
+}

@@ -63,8 +63,10 @@ ForgeCode-SaeedBookBank/
 ```
 
 ## How to Run
-
-Not ready yet. The website files will be added in Deliverable 2. Once they are in place, open `index.html` in a browser.
+**Live Website:** Open https://forgecode-ict-website.vercel.app/ in any web browser.
+**Run Locally:**
+  1. Download and extract the project folder.
+  2. Double-click `index.html` to open the site in any browser (no extra software or installation required).
 
 ## Notes
 
